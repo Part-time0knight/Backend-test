@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bd8ac973ee9d0714c99cc8f06f68a2d1, type: 3}
+  m_Name: GameSettings
+  m_EditorClassIdentifier: Assembly-CSharp::Logic.StaticData.GameSettings
+  <ClickerSettings>k__BackingField:
+    <Energy>k__BackingField:
+      <StartEnergy>k__BackingField: 1000
+      <EnergyRestore>k__BackingField: 10
+      <EnergyCost>k__BackingField: 1
+      <EnergyTick>k__BackingField: 10
+      <EnergyMax>k__BackingField: 1000
+    <Coin>k__BackingField:
+      <StartCoin>k__BackingField: 0
+      <CoinReward>k__BackingField: 1
+      <AutoPressTick>k__BackingField: 3
